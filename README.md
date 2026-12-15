@@ -1,6 +1,6 @@
 # Androgen Receptor Ligand Analysis
 
-**Receptor Ligand Clustering and Scaffold Analysis | Computer-Aided Drug Design (CADD) — Assignment 2, Group 13**
+**Receptor Ligand Clustering and Scaffold Analysis | Computer-Aided Drug Design (CADD)**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![RDKit](https://img.shields.io/badge/RDKit-Cheminformatics-247BA0) ![ChEMBL](https://img.shields.io/badge/Data-ChEMBL-16865C) ![Jupyter](https://img.shields.io/badge/Jupyter-Notebook-F37626?logo=jupyter&logoColor=white) ![Ligands](https://img.shields.io/badge/Curated_ligands-941-blue) ![Scaffolds](https://img.shields.io/badge/Scaffolds-292-blue)
 
@@ -66,7 +66,7 @@ Datasets: [Raw Ki records](CHEMBL1871_raw_Ki.csv) · [Curated ligands](CHEMBL187
 ## Methodology
 
 ```mermaid
-flowchart TD
+flowchart LR
     A[ChEMBL Ki records] --> B[SMILES validation and desalting]
     B --> C[pKi conversion and replicate aggregation]
     C --> D[Activity classification]
