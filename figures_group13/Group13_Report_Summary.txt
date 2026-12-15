@@ -1,0 +1,47 @@
+================================================================================
+GROUP 13 REPORT SUMMARY — RECEPTOR LIGAND CLUSTERING & SCAFFOLD ANALYSIS
+Receptor: Androgen receptor (CHEMBL1871) | Approved Drug: Enzalutamide (CHEMBL1082407)
+================================================================================
+
+1. TASK 1 – DOWNLOAD AND CURATE
+   - Step 1 (Raw Ki in nM, '=' relation)        : 1203 records
+   - Step 2 (Valid SMILES, largest fragment)    : 1202 records
+   - Step 3 (Unique ChEMBL IDs, median pKi)     : 941 unique compounds
+   - Step 4 (Activity labelling, pKi >= 7.0)    : 941 total (525 Actives, 416 Inactives)
+   - Step 5 (Sampled to N = 941, seed = 13) : 941 compounds (525 Actives [55.8%], 416 Inactives [44.2%])
+   - Potency range                              : pKi = 4.25 to 9.70 (Median = 7.17)
+
+2. TASK 2 – PHYSICOCHEMICAL PROFILE
+   - Compounds with >1 Lipinski Ro5 violation   : 5.53% (52/941)
+   - Size (MW) Actives vs. Inactives            : Median 354.3 Da vs. 396.9 Da (Mann-Whitney p = 2.941e-14)
+   - Lipophilicity (cLogP) Actives vs. Inactives: Median 3.59 vs. 4.37 (Mann-Whitney p = 1.015e-13)
+
+3. TASK 3 – TANIMOTO SIMILARITY & APPROVED DRUG (Enzalutamide, CHEMBL1082407)
+   - Pairwise Morgan (r=2, 2048 bits) Tanimoto  : Mean = 0.146, Median = 0.114
+   - Pairwise MACCS (166 keys) Tanimoto         : Mean = 0.436, Median = 0.422
+   - Top 5 Nearest Neighbours of Enzalutamide:
+     1) CHEMBL3588965 (Morgan T = 0.815, MACCS T = 0.803, pKi = 7.36)
+     2) CHEMBL3588960 (Morgan T = 0.779, MACCS T = 0.831, pKi = 7.17)
+     3) CHEMBL3588962 (Morgan T = 0.779, MACCS T = 0.831, pKi = 6.10)
+     4) CHEMBL3588961 (Morgan T = 0.779, MACCS T = 0.831, pKi = 7.39)
+     5) CHEMBL3588967 (Morgan T = 0.765, MACCS T = 0.794, pKi = 6.23)
+
+4. TASK 4 – BUTINA CLUSTERING
+   - Cut-off 0.5: 131 clusters, 54 singletons, largest cluster = 84
+   - Cut-off 0.6: 74 clusters, 24 singletons, largest cluster = 103  <-- CHOSEN CUT-OFF
+   - Cut-off 0.7: 52 clusters, 17 singletons, largest cluster = 179
+
+5. TASK 5 – BEMIS-MURCKO SCAFFOLDS & DIVERSITY
+   - Unique Murcko scaffolds                    : 292 across 941 compounds (ns_m = 0.310)
+   - Singleton scaffolds                        : 182 (62.3% of unique scaffolds)
+   - Top 5 scaffolds share                      : 208/941 compounds (22.1%)
+
+6. TASK 6 – DRUG SCAFFOLD PLACEMENT & ACTIVITY CLIFF
+   - Enzalutamide Murcko Scaffold                : O=C1CN(c2ccccc2)C(=S)N1c1ccccc1 (10 compounds in dataset, 9 besides the drug itself)
+   - Enzalutamide in dataset                     : yes, Cluster 3
+   - Closest cluster by centroid T              : Cluster 23 (T = 0.667)
+   - Closest cluster by mean member T           : Cluster 23 (mean T = 0.728)
+   - Selected Activity Cliff (Cluster 2)        : CHEMBL227088 (pKi = 8.64) vs. CHEMBL257988 (pKi = 6.55)
+     * Tanimoto Similarity = 0.788 | |ΔpKi| = 2.09 (124-fold Ki difference)
+     * Exact Structural Change: At the one position where the two molecules differ (everything else in the 25-atom shared core is identical): CH3 in the potent compound vs FC(F)F in the weak compound
+================================================================================

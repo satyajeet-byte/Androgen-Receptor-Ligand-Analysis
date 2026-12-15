@@ -1,0 +1,12 @@
+rdkit
+chembl_webresource_client
+numpy
+pandas
+matplotlib
+seaborn
+scipy
+scikit-learn
+requests
+urllib3
+jupyter
+ipykernel
