@@ -302,8 +302,8 @@ This project was completed collaboratively by Group 13. All five members contrib
 | --- | --- |
 | Deepak Meena | ChEMBL Ki retrieval, curation, desalting, potency distributions and descriptor calculations |
 | Vikas Meena | Lipinski analysis, violin plots, statistical testing and fingerprint generation |
-| Rishi Sharma | Tanimoto matrices, nearest-neighbour analysis, similarity plots and Butina clustering |
-| Ritanshu Sharma | Cluster-size analysis, heatmaps, t-SNE mapping, scaffold extraction and diversity metrics |
+| **[Rishi Sharma](https://github.com/Rishi-258)** | Tanimoto matrices, nearest-neighbour analysis, similarity plots and Butina clustering |
+| **[Ritanshu Sharma](https://github.com/RS7143)** | Cluster-size analysis, heatmaps, t-SNE mapping, scaffold extraction and diversity metrics |
 | **[Satyajeet Singh](https://github.com/satyajeet-byte)** | **Cluster-centroid versus modal-scaffold comparison, scaffold potency ranking, Enzalutamide cluster placement, and activity cliff detection and structural comparison** |
 
 Satyajeet Singh maintains this repository on his personal GitHub profile; the project is credited to the entire group.
